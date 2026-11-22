@@ -115,4 +115,25 @@ export const projects: Project[] = [
       "Dark/Light mode with smooth Framer Motion animations"
     ]
   },
+    {
+    slug: "join-us",
+    title: "JoinUs",
+    category: "Full Stack",
+    description: "A community-driven event management platform where users can create, join, and track social service events in their local area. Built to connect passionate individuals with local community service opportunities.",
+    image: "/projects/JoinUp.jpg", 
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Shadcn UI", "Express.js", "MongoDB Atlas", "BetterAuth", "JWT"],
+    liveLink: "https://join-up-sigma.vercel.app",
+    githubLink: "https://github.com/naderarrahman/JoinUp", 
+    serverGithubLink: "https://github.com/naderarrahman/JoinUp-Server",
+    challenges: "Implementing a robust JWT and JWKS verification system on the Express backend to protect private API routes. Additionally, creating a dynamic UI logic where events automatically transition from 'Upcoming' to 'Past/Ended' based on the current date required careful state management across both client and server.",
+    improvements: "Adding real-time chat functionality for event organizers and participants, integrating a notification system for upcoming events, and building an interactive map view to show event locations in the user's vicinity.",
+    features: [
+      "Secure Email/Password & Google OAuth via BetterAuth",
+      "Complete Event CRUD (Create, Update, Delete) capabilities",
+      "Dynamic Bento-grid gallery with glassmorphism UI",
+      "Automated event status transition (Upcoming to Past)",
+      "Protected routes using Next.js Middleware & JWT",
+      "Fully responsive design with Dark/Light mode support"
+    ]
+  },
 ]
