@@ -93,4 +93,24 @@ export const projects: Project[] = [
       "Sticky navigation and fully reusable components"
     ]
   },
+    {
+    slug: "equip-vault",
+    title: "EquipVault",
+    category: "Full Stack",
+    description: "A modern, full-stack equipment rental marketplace where individuals and businesses can list, discover, book, and pay for professional tools, cameras, and machinery with end-to-end role-based workflow management.",
+    image: "/projects/EquipVault.jpg", 
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Express.js", "MongoDB Atlas", "Better Auth", "Stripe", "Framer Motion"],
+    liveLink: "https://equip-vault.vercel.app",
+    githubLink: "https://github.com/naderarrahman/EquipVault", 
+    challenges: "Implementing a highly secure Role-Based Access Control (RBAC) system across three distinct user roles (Customer, Owner, Admin) while preventing MongoDB connection timeouts (Topology Closed) in a serverless Vercel environment. Integrating Stripe Checkout for secure payments and ImgBB for seamless client-side image uploads added significant architectural complexity.",
+    improvements: "Implementing automated email notifications for booking confirmations and status changes, and adding a cron job to automatically update booking statuses when rental end dates pass. Introducing interactive data visualization charts with Recharts for deeper analytics in the Admin and Owner dashboards.",
+    features: [
+      "Multi-role Authentication & RBAC (Customer, Owner, Admin)",
+      "Advanced server-side filtering, searching & sorting",
+      "Secure Stripe payment gateway integration",
+      "Equipment listing with ImgBB cloud image uploads",
+      "Dynamic dashboards with role-specific analytics",
+      "Dark/Light mode with smooth Framer Motion animations"
+    ]
+  },
 ]
