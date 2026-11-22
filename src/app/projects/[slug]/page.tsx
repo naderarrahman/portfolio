@@ -1,7 +1,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { ArrowLeft, Globe, CheckCircle2, AlertTriangle, Rocket, Code2 } from "lucide-react"
+import { ArrowLeft, Globe, CheckCircle2, AlertTriangle, Rocket, Code2, Server } from "lucide-react"
 
 import { GitHubIcon } from "@/components/icons/social-icons"
 import { buttonVariants } from "@/components/ui/button"
@@ -70,6 +70,19 @@ export default async function ProjectDetailsPage({ params }: ProjectDetailsProps
                   <Globe className="size-4" />
                   Live Demo
                 </a>
+
+                {project.serverGithubLink && (
+                  <a
+                    href={project.serverGithubLink}
+                    target="_blank"
+                    rel="noreferrer"
+                    className={cn(buttonVariants({ variant: "outline", size: "lg" }), "gap-2 rounded-full bg-background/50")}
+                  >
+                    <Server className="size-4" />
+                    Server Repo
+                  </a>
+                )}
+
                 <a
                   href={project.githubLink}
                   target="_blank"
@@ -77,7 +90,7 @@ export default async function ProjectDetailsPage({ params }: ProjectDetailsProps
                   className={cn(buttonVariants({ variant: "outline", size: "lg" }), "gap-2 rounded-full bg-background/50")}
                 >
                   <GitHubIcon className="size-4" />
-                  GitHub
+                  Client Repo
                 </a>
               </div>
             </div>

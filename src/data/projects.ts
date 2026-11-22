@@ -6,6 +6,7 @@ export interface Project {
   image: string
   techStack: string[]
   liveLink: string
+  serverGithubLink?: string
   githubLink: string
   challenges: string
   improvements: string
@@ -102,6 +103,7 @@ export const projects: Project[] = [
     techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Express.js", "MongoDB Atlas", "Better Auth", "Stripe", "Framer Motion"],
     liveLink: "https://equip-vault.vercel.app",
     githubLink: "https://github.com/naderarrahman/EquipVault", 
+    serverGithubLink: "https://github.com/naderarrahman/EquipVault-server",
     challenges: "Implementing a highly secure Role-Based Access Control (RBAC) system across three distinct user roles (Customer, Owner, Admin) while preventing MongoDB connection timeouts (Topology Closed) in a serverless Vercel environment. Integrating Stripe Checkout for secure payments and ImgBB for seamless client-side image uploads added significant architectural complexity.",
     improvements: "Implementing automated email notifications for booking confirmations and status changes, and adding a cron job to automatically update booking statuses when rental end dates pass. Introducing interactive data visualization charts with Recharts for deeper analytics in the Admin and Owner dashboards.",
     features: [

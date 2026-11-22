@@ -4,7 +4,7 @@ import { useState } from "react"
 import Image from "next/image"
 import Link from "next/link"
 import { motion, AnimatePresence } from "framer-motion"
-import { ArrowUpRight, Globe, FolderX } from "lucide-react"
+import { ArrowUpRight, Globe, FolderX, Server } from "lucide-react"
 
 import { GitHubIcon } from "@/components/icons/social-icons"
 import { FadeIn } from "@/components/ui/FadeIn"
@@ -73,10 +73,7 @@ export function Projects() {
           </FadeIn>
 
           {/* Projects Grid */}
-          <motion.div 
-            layout
-            className="mt-10"
-          >
+          <motion.div layout className="mt-10">
             <AnimatePresence mode="popLayout">
               {filteredProjects.length === 0 ? (
                 <motion.div 
@@ -150,7 +147,7 @@ export function Projects() {
                           )}
                         </div>
 
-                        {/* Actions (View Details + Live + GitHub) */}
+                        {/* Actions (View Details + Live + Server + Client) */}
                         <div className="mt-6 flex items-center gap-2">
                           <Link 
                             href={`/projects/${project.slug}`}
@@ -159,21 +156,38 @@ export function Projects() {
                             View Details
                             <ArrowUpRight className="size-4" />
                           </Link>
+                          
                           <a
                             href={project.liveLink}
                             target="_blank"
                             rel="noreferrer"
                             aria-label="Live Demo"
                             className={cn(buttonVariants({ variant: "outline", size: "icon" }))}
+                            title="Live Demo"
                           >
                             <Globe className="size-4" />
                           </a>
+
+                          {project.serverGithubLink && (
+                            <a
+                              href={project.serverGithubLink}
+                              target="_blank"
+                              rel="noreferrer"
+                              aria-label="Server Repository"
+                              className={cn(buttonVariants({ variant: "outline", size: "icon" }))}
+                              title="Server Repository"
+                            >
+                              <Server className="size-4" />
+                            </a>
+                          )}
+
                           <a
                             href={project.githubLink}
                             target="_blank"
                             rel="noreferrer"
-                            aria-label="GitHub Repository"
+                            aria-label="Client Repository"
                             className={cn(buttonVariants({ variant: "outline", size: "icon" }))}
+                            title="Client Repository"
                           >
                             <GitHubIcon className="size-4" />
                           </a>
