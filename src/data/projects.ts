@@ -136,4 +136,25 @@ export const projects: Project[] = [
       "Fully responsive design with Dark/Light mode support"
     ]
   },
+  {
+    slug: "lifelink",
+    title: "LifeLink",
+    category: "Full Stack",
+    description: "A full-stack blood donation and community support platform designed to connect blood donors with recipients efficiently, featuring donor search, donation request management, Stripe funding, and an AI assistant.",
+    image: "/projects/LifeLink.png",
+    techStack: ["Next.js", "React.js", "TypeScript", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Better Auth", "JWT", "Stripe"],
+    liveLink: "https://lifelink-blood-donation-23r8.vercel.app",
+    githubLink: "https://github.com/naderarrahman/lifelink-blood-donation/tree/main/client",
+    serverGithubLink: "https://github.com/naderarrahman/lifelink-blood-donation/tree/main/server",
+    challenges: "Integrating multiple core workflows—role-based dashboards, blood-group filtered donor search, Stripe funding, and an AI-powered chatbot—into a single maintainable full-stack architecture while ensuring secure route protection with Better Auth and JWT verification.",
+    improvements: "Adding real-time donor availability notifications via email or SMS, integrating an interactive map for locating nearby blood banks and donors, and expanding the AI chatbot with location-aware emergency guidance.",
+    features: [
+      "Donor search with blood group filtering",
+      "Create and manage blood donation requests",
+      "Role-based dashboards with protected routes",
+      "Stripe-powered funding system integration",
+      "AI-powered chatbot for real-time user assistance",
+      "Secure Better Auth & JWT authentication with Dark/Light mode"
+    ]
+  },
 ]
