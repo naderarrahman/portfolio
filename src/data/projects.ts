@@ -14,6 +14,69 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+    {
+    slug: "lifelink",
+    title: "LifeLink",
+    category: "Full Stack",
+    description: "A full-stack blood donation and community support platform designed to connect blood donors with recipients efficiently, featuring donor search, donation request management, Stripe funding, and an AI assistant.",
+    image: "/projects/LifeLink.png",
+    techStack: ["Next.js", "React.js", "TypeScript", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Better Auth", "JWT", "Stripe"],
+    liveLink: "https://lifelink-blood-donation-23r8.vercel.app",
+    githubLink: "https://github.com/naderarrahman/lifelink-blood-donation/tree/main/client",
+    serverGithubLink: "https://github.com/naderarrahman/lifelink-blood-donation/tree/main/server",
+    challenges: "Integrating multiple core workflows—role-based dashboards, blood-group filtered donor search, Stripe funding, and an AI-powered chatbot—into a single maintainable full-stack architecture while ensuring secure route protection with Better Auth and JWT verification.",
+    improvements: "Adding real-time donor availability notifications via email or SMS, integrating an interactive map for locating nearby blood banks and donors, and expanding the AI chatbot with location-aware emergency guidance.",
+    features: [
+      "Donor search with blood group filtering",
+      "Create and manage blood donation requests",
+      "Role-based dashboards with protected routes",
+      "Stripe-powered funding system integration",
+      "AI-powered chatbot for real-time user assistance",
+      "Secure Better Auth & JWT authentication with Dark/Light mode"
+    ]
+  },
+  {
+    slug: "equip-vault",
+    title: "EquipVault",
+    category: "Full Stack",
+    description: "A modern, full-stack equipment rental marketplace where individuals and businesses can list, discover, book, and pay for professional tools, cameras, and machinery with end-to-end role-based workflow management.",
+    image: "/projects/EquipVault.jpg", 
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Express.js", "MongoDB Atlas", "Better Auth", "Stripe", "Framer Motion"],
+    liveLink: "https://equip-vault.vercel.app",
+    githubLink: "https://github.com/naderarrahman/EquipVault", 
+    serverGithubLink: "https://github.com/naderarrahman/EquipVault-server",
+    challenges: "Implementing a highly secure Role-Based Access Control (RBAC) system across three distinct user roles (Customer, Owner, Admin) while preventing MongoDB connection timeouts (Topology Closed) in a serverless Vercel environment. Integrating Stripe Checkout for secure payments and ImgBB for seamless client-side image uploads added significant architectural complexity.",
+    improvements: "Implementing automated email notifications for booking confirmations and status changes, and adding a cron job to automatically update booking statuses when rental end dates pass. Introducing interactive data visualization charts with Recharts for deeper analytics in the Admin and Owner dashboards.",
+    features: [
+      "Multi-role Authentication & RBAC (Customer, Owner, Admin)",
+      "Advanced server-side filtering, searching & sorting",
+      "Secure Stripe payment gateway integration",
+      "Equipment listing with ImgBB cloud image uploads",
+      "Dynamic dashboards with role-specific analytics",
+      "Dark/Light mode with smooth Framer Motion animations"
+    ]
+  },
+   {
+    slug: "join-us",
+    title: "JoinUs",
+    category: "Full Stack",
+    description: "A community-driven event management platform where users can create, join, and track social service events in their local area. Built to connect passionate individuals with local community service opportunities.",
+    image: "/projects/JoinUp.jpg", 
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Shadcn UI", "Express.js", "MongoDB Atlas", "BetterAuth", "JWT"],
+    liveLink: "https://join-up-sigma.vercel.app",
+    githubLink: "https://github.com/naderarrahman/JoinUp", 
+    serverGithubLink: "https://github.com/naderarrahman/JoinUp-Server",
+    challenges: "Implementing a robust JWT and JWKS verification system on the Express backend to protect private API routes. Additionally, creating a dynamic UI logic where events automatically transition from 'Upcoming' to 'Past/Ended' based on the current date required careful state management across both client and server.",
+    improvements: "Adding real-time chat functionality for event organizers and participants, integrating a notification system for upcoming events, and building an interactive map view to show event locations in the user's vicinity.",
+    features: [
+      "Secure Email/Password & Google OAuth via BetterAuth",
+      "Complete Event CRUD (Create, Update, Delete) capabilities",
+      "Dynamic Bento-grid gallery with glassmorphism UI",
+      "Automated event status transition (Upcoming to Past)",
+      "Protected routes using Next.js Middleware & JWT",
+      "Fully responsive design with Dark/Light mode support"
+    ]
+  },
   {
     slug: "bangla-news-24",
     title: "Bangla News 24",
@@ -94,67 +157,5 @@ export const projects: Project[] = [
       "Sticky navigation and fully reusable components"
     ]
   },
-    {
-    slug: "equip-vault",
-    title: "EquipVault",
-    category: "Full Stack",
-    description: "A modern, full-stack equipment rental marketplace where individuals and businesses can list, discover, book, and pay for professional tools, cameras, and machinery with end-to-end role-based workflow management.",
-    image: "/projects/EquipVault.jpg", 
-    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Express.js", "MongoDB Atlas", "Better Auth", "Stripe", "Framer Motion"],
-    liveLink: "https://equip-vault.vercel.app",
-    githubLink: "https://github.com/naderarrahman/EquipVault", 
-    serverGithubLink: "https://github.com/naderarrahman/EquipVault-server",
-    challenges: "Implementing a highly secure Role-Based Access Control (RBAC) system across three distinct user roles (Customer, Owner, Admin) while preventing MongoDB connection timeouts (Topology Closed) in a serverless Vercel environment. Integrating Stripe Checkout for secure payments and ImgBB for seamless client-side image uploads added significant architectural complexity.",
-    improvements: "Implementing automated email notifications for booking confirmations and status changes, and adding a cron job to automatically update booking statuses when rental end dates pass. Introducing interactive data visualization charts with Recharts for deeper analytics in the Admin and Owner dashboards.",
-    features: [
-      "Multi-role Authentication & RBAC (Customer, Owner, Admin)",
-      "Advanced server-side filtering, searching & sorting",
-      "Secure Stripe payment gateway integration",
-      "Equipment listing with ImgBB cloud image uploads",
-      "Dynamic dashboards with role-specific analytics",
-      "Dark/Light mode with smooth Framer Motion animations"
-    ]
-  },
-    {
-    slug: "join-us",
-    title: "JoinUs",
-    category: "Full Stack",
-    description: "A community-driven event management platform where users can create, join, and track social service events in their local area. Built to connect passionate individuals with local community service opportunities.",
-    image: "/projects/JoinUp.jpg", 
-    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Shadcn UI", "Express.js", "MongoDB Atlas", "BetterAuth", "JWT"],
-    liveLink: "https://join-up-sigma.vercel.app",
-    githubLink: "https://github.com/naderarrahman/JoinUp", 
-    serverGithubLink: "https://github.com/naderarrahman/JoinUp-Server",
-    challenges: "Implementing a robust JWT and JWKS verification system on the Express backend to protect private API routes. Additionally, creating a dynamic UI logic where events automatically transition from 'Upcoming' to 'Past/Ended' based on the current date required careful state management across both client and server.",
-    improvements: "Adding real-time chat functionality for event organizers and participants, integrating a notification system for upcoming events, and building an interactive map view to show event locations in the user's vicinity.",
-    features: [
-      "Secure Email/Password & Google OAuth via BetterAuth",
-      "Complete Event CRUD (Create, Update, Delete) capabilities",
-      "Dynamic Bento-grid gallery with glassmorphism UI",
-      "Automated event status transition (Upcoming to Past)",
-      "Protected routes using Next.js Middleware & JWT",
-      "Fully responsive design with Dark/Light mode support"
-    ]
-  },
-  {
-    slug: "lifelink",
-    title: "LifeLink",
-    category: "Full Stack",
-    description: "A full-stack blood donation and community support platform designed to connect blood donors with recipients efficiently, featuring donor search, donation request management, Stripe funding, and an AI assistant.",
-    image: "/projects/LifeLink.png",
-    techStack: ["Next.js", "React.js", "TypeScript", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Better Auth", "JWT", "Stripe"],
-    liveLink: "https://lifelink-blood-donation-23r8.vercel.app",
-    githubLink: "https://github.com/naderarrahman/lifelink-blood-donation/tree/main/client",
-    serverGithubLink: "https://github.com/naderarrahman/lifelink-blood-donation/tree/main/server",
-    challenges: "Integrating multiple core workflows—role-based dashboards, blood-group filtered donor search, Stripe funding, and an AI-powered chatbot—into a single maintainable full-stack architecture while ensuring secure route protection with Better Auth and JWT verification.",
-    improvements: "Adding real-time donor availability notifications via email or SMS, integrating an interactive map for locating nearby blood banks and donors, and expanding the AI chatbot with location-aware emergency guidance.",
-    features: [
-      "Donor search with blood group filtering",
-      "Create and manage blood donation requests",
-      "Role-based dashboards with protected routes",
-      "Stripe-powered funding system integration",
-      "AI-powered chatbot for real-time user assistance",
-      "Secure Better Auth & JWT authentication with Dark/Light mode"
-    ]
-  },
+    
 ]
